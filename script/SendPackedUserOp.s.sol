@@ -9,7 +9,8 @@ import {MessageHashUtils} from "lib/openzeppelin-contracts/contracts/utils/crypt
 
 contract SendPackedUserOp is Script {
     using MessageHashUtils for bytes32;
-    function run() public {}
+    function run() public {
+    }
 
     function generateSignedUserOp(
         bytes memory callData,
